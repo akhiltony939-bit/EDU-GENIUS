@@ -1,0 +1,6 @@
+{
+  "name": "EDU GENIUS",
+  "description": "AI-powered adaptive learning, intelligent assessment, and performance analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
